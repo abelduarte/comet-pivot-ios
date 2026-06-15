@@ -1,0 +1,50 @@
+name: CometPivot
+options:
+  bundleIdPrefix: com.abelduarte
+  deploymentTarget:
+    iOS: "17.0"
+settings:
+  MARKETING_VERSION: "1.0"
+  CURRENT_PROJECT_VERSION: "1"
+targets:
+  CometPivot:
+    type: application
+    platform: iOS
+    sources:
+      - CometPivot/Sources
+      - CometPivot/Resources
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.abelduarte.cometpivot
+      INFOPLIST_FILE: CometPivot/Resources/Info.plist
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+      DEVELOPMENT_TEAM: ""
+    info:
+      path: CometPivot/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: Comet Pivot
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        UILaunchScreen:
+          UIColorName: LaunchBackground
+        UIRequiresFullScreen: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+  CometPivotTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - CometPivotTests
+    settings:
+      GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: CometPivot
+  CometPivotUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - CometPivotUITests
+    settings:
+      GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: CometPivot

@@ -1,0 +1,545 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0DE7C3553C51C34B1BEE3F5B /* GameModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4A166ED651FAE25CCBCD8AD /* GameModelTests.swift */; };
+		0EE7CFC9A76002B9AA0612A2 /* CometPivotApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ABB9A1463BE4E34099DB7B9 /* CometPivotApp.swift */; };
+		561394FE446CF31B9C9EFC7B /* LeaderboardClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F69153030E451AF47F423D53 /* LeaderboardClient.swift */; };
+		6567DEACC7C79A9D6082879B /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D44C4426A22AA63EC4CED14 /* GameScene.swift */; };
+		704A62455D292ED8E80FE794 /* LeaderboardDecodingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 589516FC10335C3BF2542F01 /* LeaderboardDecodingTests.swift */; };
+		8CEDFA2B209BBCD61E06A557 /* LeaderboardModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43D6054CC4ED0A5585F59366 /* LeaderboardModels.swift */; };
+		A428132FBDC252759256CC4C /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2104E8F949017A4DD87300D /* AppState.swift */; };
+		ADB68E3B9EB2606510417167 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0FD93836B435682FEF0A07E2 /* Assets.xcassets */; };
+		B7A016260C8857B2A13A7DF9 /* GameModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64D67E4EF8472F787BF8DA0F /* GameModel.swift */; };
+		CE1CC0FDD03C3A26CD7E95D2 /* CometPivotUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF45FC29408ECD90F7F93368 /* CometPivotUITests.swift */; };
+		F0686CBDE36A0481198721C0 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30052060ABF87110ED4496FE /* RootView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7BD5DD90AFC702B93F49DDD1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8FEDD4E64C7E4E3DD5ECE3F3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BFB30E87BBA4BD1E0CF38538;
+			remoteInfo = CometPivot;
+		};
+		E95356467C6702FAA988782B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8FEDD4E64C7E4E3DD5ECE3F3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BFB30E87BBA4BD1E0CF38538;
+			remoteInfo = CometPivot;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0FD93836B435682FEF0A07E2 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2ABB9A1463BE4E34099DB7B9 /* CometPivotApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CometPivotApp.swift; sourceTree = "<group>"; };
+		2D44C4426A22AA63EC4CED14 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		30052060ABF87110ED4496FE /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		43D6054CC4ED0A5585F59366 /* LeaderboardModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardModels.swift; sourceTree = "<group>"; };
+		589516FC10335C3BF2542F01 /* LeaderboardDecodingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardDecodingTests.swift; sourceTree = "<group>"; };
+		64D67E4EF8472F787BF8DA0F /* GameModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameModel.swift; sourceTree = "<group>"; };
+		69E7810788CFB73391446B2A /* CometPivotUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CometPivotUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7353CBC3D4D6AB655352C0A7 /* CometPivot.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = CometPivot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8C718CC7AF6B98D5F30029CF /* CometPivotTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CometPivotTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A4A166ED651FAE25CCBCD8AD /* GameModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameModelTests.swift; sourceTree = "<group>"; };
+		D2104E8F949017A4DD87300D /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		F31B9970AEFF262024770744 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F69153030E451AF47F423D53 /* LeaderboardClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeaderboardClient.swift; sourceTree = "<group>"; };
+		FF45FC29408ECD90F7F93368 /* CometPivotUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CometPivotUITests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2A11416EDD50D1BACBDE83C5 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0FD93836B435682FEF0A07E2 /* Assets.xcassets */,
+				F31B9970AEFF262024770744 /* Info.plist */,
+			);
+			name = Resources;
+			path = CometPivot/Resources;
+			sourceTree = "<group>";
+		};
+		4297513742F6873BDD990A23 = {
+			isa = PBXGroup;
+			children = (
+				4F9DDEA91CE51895425BC84E /* CometPivotTests */,
+				FBE236F48725C726DBF988F9 /* CometPivotUITests */,
+				2A11416EDD50D1BACBDE83C5 /* Resources */,
+				DA2588A3B32B5AD6FBAC08D9 /* Sources */,
+				F781D709737F0F00659F0D0D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4F9DDEA91CE51895425BC84E /* CometPivotTests */ = {
+			isa = PBXGroup;
+			children = (
+				A4A166ED651FAE25CCBCD8AD /* GameModelTests.swift */,
+				589516FC10335C3BF2542F01 /* LeaderboardDecodingTests.swift */,
+			);
+			path = CometPivotTests;
+			sourceTree = "<group>";
+		};
+		DA2588A3B32B5AD6FBAC08D9 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				D2104E8F949017A4DD87300D /* AppState.swift */,
+				2ABB9A1463BE4E34099DB7B9 /* CometPivotApp.swift */,
+				64D67E4EF8472F787BF8DA0F /* GameModel.swift */,
+				2D44C4426A22AA63EC4CED14 /* GameScene.swift */,
+				F69153030E451AF47F423D53 /* LeaderboardClient.swift */,
+				43D6054CC4ED0A5585F59366 /* LeaderboardModels.swift */,
+				30052060ABF87110ED4496FE /* RootView.swift */,
+			);
+			name = Sources;
+			path = CometPivot/Sources;
+			sourceTree = "<group>";
+		};
+		F781D709737F0F00659F0D0D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7353CBC3D4D6AB655352C0A7 /* CometPivot.app */,
+				8C718CC7AF6B98D5F30029CF /* CometPivotTests.xctest */,
+				69E7810788CFB73391446B2A /* CometPivotUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FBE236F48725C726DBF988F9 /* CometPivotUITests */ = {
+			isa = PBXGroup;
+			children = (
+				FF45FC29408ECD90F7F93368 /* CometPivotUITests.swift */,
+			);
+			path = CometPivotUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		825E2C98FC52911E7B9CE658 /* CometPivotTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 504230AA7C7F53C16D747B54 /* Build configuration list for PBXNativeTarget "CometPivotTests" */;
+			buildPhases = (
+				EF361AC04A6FF2FCB03881E9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				330553396C861673427722DF /* PBXTargetDependency */,
+			);
+			name = CometPivotTests;
+			packageProductDependencies = (
+			);
+			productName = CometPivotTests;
+			productReference = 8C718CC7AF6B98D5F30029CF /* CometPivotTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		BFB30E87BBA4BD1E0CF38538 /* CometPivot */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8225F103846564CBF1A746CE /* Build configuration list for PBXNativeTarget "CometPivot" */;
+			buildPhases = (
+				5E1F26D8821B4E69E08A95CA /* Sources */,
+				72733E9B6DBDCF9B498E6131 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CometPivot;
+			packageProductDependencies = (
+			);
+			productName = CometPivot;
+			productReference = 7353CBC3D4D6AB655352C0A7 /* CometPivot.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FCFC5C1C749C10144DF224D9 /* CometPivotUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A53DB467E29C1657036381A3 /* Build configuration list for PBXNativeTarget "CometPivotUITests" */;
+			buildPhases = (
+				BA4C655E2746143997F97BBA /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B350B14CC41B6F8C7A5E9ED5 /* PBXTargetDependency */,
+			);
+			name = CometPivotUITests;
+			packageProductDependencies = (
+			);
+			productName = CometPivotUITests;
+			productReference = 69E7810788CFB73391446B2A /* CometPivotUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8FEDD4E64C7E4E3DD5ECE3F3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					BFB30E87BBA4BD1E0CF38538 = {
+						DevelopmentTeam = "";
+					};
+					FCFC5C1C749C10144DF224D9 = {
+						TestTargetID = BFB30E87BBA4BD1E0CF38538;
+					};
+				};
+			};
+			buildConfigurationList = 3E19DE7C7AD76586EEE122F8 /* Build configuration list for PBXProject "CometPivot" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 4297513742F6873BDD990A23;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F781D709737F0F00659F0D0D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BFB30E87BBA4BD1E0CF38538 /* CometPivot */,
+				825E2C98FC52911E7B9CE658 /* CometPivotTests */,
+				FCFC5C1C749C10144DF224D9 /* CometPivotUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		72733E9B6DBDCF9B498E6131 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ADB68E3B9EB2606510417167 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5E1F26D8821B4E69E08A95CA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A428132FBDC252759256CC4C /* AppState.swift in Sources */,
+				0EE7CFC9A76002B9AA0612A2 /* CometPivotApp.swift in Sources */,
+				B7A016260C8857B2A13A7DF9 /* GameModel.swift in Sources */,
+				6567DEACC7C79A9D6082879B /* GameScene.swift in Sources */,
+				561394FE446CF31B9C9EFC7B /* LeaderboardClient.swift in Sources */,
+				8CEDFA2B209BBCD61E06A557 /* LeaderboardModels.swift in Sources */,
+				F0686CBDE36A0481198721C0 /* RootView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BA4C655E2746143997F97BBA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE1CC0FDD03C3A26CD7E95D2 /* CometPivotUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EF361AC04A6FF2FCB03881E9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0DE7C3553C51C34B1BEE3F5B /* GameModelTests.swift in Sources */,
+				704A62455D292ED8E80FE794 /* LeaderboardDecodingTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		330553396C861673427722DF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BFB30E87BBA4BD1E0CF38538 /* CometPivot */;
+			targetProxy = E95356467C6702FAA988782B /* PBXContainerItemProxy */;
+		};
+		B350B14CC41B6F8C7A5E9ED5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BFB30E87BBA4BD1E0CF38538 /* CometPivot */;
+			targetProxy = 7BD5DD90AFC702B93F49DDD1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0D047FE94D87618166BE8C71 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abelduarte.CometPivotUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CometPivot;
+			};
+			name = Debug;
+		};
+		13F118E9A3A6425EE8D0FA92 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		162A0691693D323F5A7F6B2E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = CometPivot/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abelduarte.cometpivot;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2C4AA94462435395ED673E71 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		981A7E36CE64E6B2C081D376 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abelduarte.CometPivotTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CometPivot.app/CometPivot";
+			};
+			name = Debug;
+		};
+		A5ADFB74BA0503BA5EE74D1A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = CometPivot/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abelduarte.cometpivot;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B44D22C3A0016B57F428DFBE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abelduarte.CometPivotUITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CometPivot;
+			};
+			name = Release;
+		};
+		BC4A08E917EE688282E838B4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.abelduarte.CometPivotTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CometPivot.app/CometPivot";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3E19DE7C7AD76586EEE122F8 /* Build configuration list for PBXProject "CometPivot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13F118E9A3A6425EE8D0FA92 /* Debug */,
+				2C4AA94462435395ED673E71 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		504230AA7C7F53C16D747B54 /* Build configuration list for PBXNativeTarget "CometPivotTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				981A7E36CE64E6B2C081D376 /* Debug */,
+				BC4A08E917EE688282E838B4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8225F103846564CBF1A746CE /* Build configuration list for PBXNativeTarget "CometPivot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				162A0691693D323F5A7F6B2E /* Debug */,
+				A5ADFB74BA0503BA5EE74D1A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A53DB467E29C1657036381A3 /* Build configuration list for PBXNativeTarget "CometPivotUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0D047FE94D87618166BE8C71 /* Debug */,
+				B44D22C3A0016B57F428DFBE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8FEDD4E64C7E4E3DD5ECE3F3 /* Project object */;
+}
